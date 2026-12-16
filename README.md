@@ -22,7 +22,7 @@ Progress is saved in the browser on that device. Clearing site data erases it.
 
 ## Hosting and tests
 
-The game is fully static, so GitHub Pages can host it. `npm run deploy` builds with the `/ridgeline-rally/` base path and publishes `dist` to the `gh-pages` branch. Change the base in `package.json` if the repository name differs.
+The game is fully static, so GitHub Pages can host it. `npm run deploy` builds with the `/ridgeline-rally/` base path and publishes `dist` to the `gh-pages` branch of the git remote named `fork`. Change the base in `package.json` if the repository name differs.
 
 To try a build on a phone, run `npm run preview` and open the **Network** URL printed by Vite on the same network.
 
